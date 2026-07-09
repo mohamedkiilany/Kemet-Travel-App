@@ -6,10 +6,10 @@ A premium Flutter tourism app for exploring Egypt — built by a small team as a
 [![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white)](https://dart.dev)
 [![Architecture](https://img.shields.io/badge/Architecture-Clean-informational)]()
-[![State Management](https://img.shields.io/badge/State-Riverpod-6236FF)]()
+<!-- [![State Management](https://img.shields.io/badge/State-Riverpod-6236FF)]() -->
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
  
-[Website](https://kemet-app.base44.app/) · [Report a Bug](../../issues) · [Request a Feature](../../issues)
+<!-- [Website](https://kemet-app.base44.app/) · [Report a Bug](../../issues) · [Request a Feature](../../issues) -->
  
 </div>
 ---
